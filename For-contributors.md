@@ -1,1 +1,1 @@
-Please make sure that comments for your commit is compliant with this commit message convention: http://netty.io/wiki/writing-a-commit-message.html 
+Please make sure that the comment of your commit is compliant with this commit message convention: http://netty.io/wiki/writing-a-commit-message.html 
